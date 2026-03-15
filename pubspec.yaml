@@ -1,0 +1,7 @@
+name: praktika4_final
+description: Praktika 4 final
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  http: any
